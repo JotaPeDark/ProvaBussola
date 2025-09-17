@@ -1,0 +1,1 @@
+{"version":3,"file":"destino.schema.js","sourceRoot":"","sources":["../../../src/destino/schemas/destino.schema.ts"],"names":[],"mappings":";;;;;;;;;;;;AAAA,+CAA+D;AAMxD,IAAM,OAAO,GAAb,MAAM,OAAO;IAGhB,IAAI,CAAS;CAEhB,CAAA;AALY,0BAAO;AAGhB;IADC,IAAA,eAAI,GAAE;;qCACM;kBAHJ,OAAO;IADnB,IAAA,iBAAM,GAAE;GACI,OAAO,CAKnB;AAEY,QAAA,aAAa,GAAG,wBAAa,CAAC,cAAc,CAAC,OAAO,CAAC,CAAC"}
